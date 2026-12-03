@@ -3,7 +3,7 @@
 Builds on Tutorial 1 by replacing the single rainfall input with a weighted combination of three rainfall stations, demonstrating Kalix's expression syntax.
 
 The walk-through lives on the Kalix User Guide:
-[Tutorial 2 on Notion](https://chasegan.notion.site/Tutorial-2-Expressions-3713cd7417a281ef90f6d65d71b8de4c)
+[Tutorial 2 on kalix.org](https://kalix.org/tutorials/02-expressions/)
 
 ## Files
 

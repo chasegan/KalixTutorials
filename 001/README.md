@@ -3,7 +3,7 @@
 A Sacramento catchment node feeding a downstream gauge node, for the (fictional) Stringybark Creek, 1980–2009.
 
 The walk-through lives on the Kalix User Guide:
-[Tutorial 1 on Notion](https://chasegan.notion.site/Tutorial-1-Build-your-first-model-3713cd7417a2811fbf8ace31792467c5)
+[Tutorial 1 on kalix.org](https://kalix.org/tutorials/01-first-model/)
 
 ## Files
 
